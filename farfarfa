@@ -1,0 +1,30 @@
+names = ["Rahim", "Karim", "Sakib", "Nadia", "Ayesha"]
+marks = [85, 70, 90, 65, 80]
+
+# Convert two lists into dictionary
+students = dict(zip(names, marks))
+
+print("Student Dictionary:", students)
+
+# Initialize variables
+total = 0
+maximum = 0
+minimum = 100
+
+# Loop through dictionary
+for name, mark in students.items():
+    total += mark
+
+    if mark > maximum:
+        maximum = mark
+
+    if mark < minimum:
+        minimum = mark
+
+# Calculate average
+average = total / len(students)
+
+# Display results
+print("Class Average:", average)
+print("Maximum Mark:", maximum)
+print("Minimum Mark:", minimum)
